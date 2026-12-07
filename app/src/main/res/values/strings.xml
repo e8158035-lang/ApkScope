@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ApkScope</string>
+    <string name="live_desc">Local-only live capture: records screens and taps of the app you choose, so ApkScope can add real runtime behaviour to its report. Nothing leaves your device; typed text and passwords are never recorded.</string>
+</resources>
